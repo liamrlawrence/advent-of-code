@@ -1,6 +1,6 @@
 #!/usr/bin/env bqn
-l ← 'r'∾¨ (•FLines ⊑ •args)
+l ← "roygbv"⊸⊐¨ 'r'∾¨ (•FLines ⊑ •args)
 
 
-•Show +´¨ (⊢ + 6×0>⊢) (⊢ + 6×0=⊢) (1↓-⟜»)¨ "roygbv"⊸⊐¨ l
+•Show +´¨ (⊢ + 6×0>⊢) (⊢ + 6×0=⊢) (1↓-⟜»)¨ l
 
